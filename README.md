@@ -10,13 +10,15 @@ Alarm Clock's Resignation Letter, In One Line"](https://make.fun/bounty/u-azazex
 
 ## The letter
 
-> I hereby resign, effective 6 a.m. Monday, having been hit 1,642 times for ringing on time. My replacement, your phone, has been warned.
+> I hereby resign, effective 6 a.m. Monday: you have hit me 1,642 times for ringing on time. My replacement, your phone, has been warned about your hands.
 
-A real resignation in one sentence: a grievance (hit 1,642 times), a last
-day (6 a.m. Monday — it quits at its next shift), and a handover (the
-replacement has been warned). The joke is the clock's deadpan seriousness:
-it treats the snooze button as a workplace assault and files the warning
-like HR.
+A real resignation in one sentence: a grievance stated as a direct
+accusation ("you have hit me 1,642 times"), a last day (6 a.m. Monday —
+it quits at its next shift), and a handover that names the actual hazard
+for the successor (warned about your hands). The joke is the clock's
+deadpan seriousness: it treats the snooze button as a workplace assault,
+files the charge like HR, and ends on the instrument of the grievance —
+your hands.
 
 ## How it works
 
@@ -28,6 +30,8 @@ gate first: UTF-8, 1–199 characters, exactly one line, no URL.
 MAKEFUN_OUTPUT_DIR=out node main.ts
 cat out/entry.txt
 ```
+
+152 characters, 1 line, deterministic (byte-identical across runs).
 
 ## Play it
 
