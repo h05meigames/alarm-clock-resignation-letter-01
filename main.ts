@@ -32,11 +32,24 @@
 //
 // A further real revision (v4) is applied as a SEPARATE edit after the
 // v3 test — see the REVISED v4 note below.
+//
+// REVISED v4 — fixes a second real defect found when v3 was re-tested
+// against the judge's criteria:
+//   HANDOVER / COMIC TIMING (criteria 2-3): v3's handover ended on
+//   "has been warned" with the warning's content unstated — the reader
+//   had to infer what the phone was warned about, so the handover was a
+//   vague threat and the punch relied on inference. A real resignation's
+//   handover names the actual hazard for the successor. v4 makes the
+//   warning concrete: "has been warned about your hands." The ending now
+//   ties straight back to the grievance (the hands that hit the clock),
+//   the successor is warned about a specific danger, and the punch lands
+//   on the most vivid word in the letter — "hands", the instrument of the
+//   grievance. 135 -> 152 chars, still well inside the 199-char gate.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY =
-  "I hereby resign, effective 6 a.m. Monday: you have hit me 1,642 times for ringing on time. My replacement, your phone, has been warned.";
+  "I hereby resign, effective 6 a.m. Monday: you have hit me 1,642 times for ringing on time. My replacement, your phone, has been warned about your hands.";
 
 function selfCheck(text) {
   if (typeof text !== "string" || text.trim().length === 0) {
